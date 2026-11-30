@@ -1,5 +1,6 @@
 // Group members, in the order they are listed on the members page: by role, then alumni. `role` is the person's highest
-// ATOM role (Lancelot, 30 Nov 2026): Founder and director, Project PI, Project lead, Researcher, Advisor.
+// ATOM role (Lancelot, 30 Nov 2026): Founder and director, Project PI, Project lead, Researcher, Advisor (to ATOM as
+// a whole), Project advisor (on a project).
 export type Member = {
   id: string;
   name: string;
@@ -320,7 +321,7 @@ const membersRaw: Member[] = [
   {
     id: "tgavenciak",
     name: "Tomáš Gavenčiak",
-    role: "Advisor",
+    role: "Project advisor",
     affiliation: "Charles University · ACS Research",
     bio: "AI alignment, game theory, and LLM agent interactions",
     photo: placeholder("tgavenciak"),
