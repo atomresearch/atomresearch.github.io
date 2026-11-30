@@ -1,4 +1,5 @@
-// Group members, in the order they are listed on the members page: by role, then alumni. `role` is the person's highest
+// Group members, in the order they are listed on the members page: roughly by role (Lancelot's
+// order, 30 Nov: Mridul after Mathis, Manoosh after the project PIs), then alumni. `role` is the person's highest
 // ATOM role (Lancelot, 30 Nov 2026): Founder and director, Project PI, Project lead, Researcher, Advisor (to ATOM as
 // a whole), Project advisor (on a project).
 export type Member = {
@@ -79,6 +80,19 @@ const membersRaw: Member[] = [
     group: "members",
   },
   {
+    id: "msharma",
+    name: "Mridul Sharma",
+    role: "Researcher",
+    affiliation: "IRIIS",
+    bio: "Language Models, VLA models, Reinforcement Learning",
+    photo: placeholder("msharma"),
+    links: {
+      website: "https://mridul3301.github.io/",
+      scholar: "https://scholar.google.com/citations?user=TSC8VqkAAAAJ&hl=en",
+    },
+    group: "members",
+  },
+  {
     id: "apashea",
     name: "Andrew Pashea",
     role: "Project PI",
@@ -101,6 +115,18 @@ const membersRaw: Member[] = [
     links: {
       scholar: "https://scholar.google.com/citations?user=fG9vZC4AAAAJ",
       github: "https://github.com/salvatomm",
+    },
+    group: "members",
+  },
+  {
+    id: "msamiei",
+    name: "Manoosh Samiei",
+    role: "Researcher",
+    affiliation: "Mila",
+    bio: "Principled hierarchies",
+    photo: placeholder("msamiei"),
+    links: {
+      website: "https://manooshsamiei.github.io/",
     },
     group: "members",
   },
@@ -168,19 +194,6 @@ const membersRaw: Member[] = [
     group: "members",
   },
   {
-    id: "msharma",
-    name: "Mridul Sharma",
-    role: "Researcher",
-    affiliation: "IRIIS",
-    bio: "Language Models, VLA models, Reinforcement Learning",
-    photo: placeholder("msharma"),
-    links: {
-      website: "https://mridul3301.github.io/",
-      scholar: "https://scholar.google.com/citations?user=TSC8VqkAAAAJ&hl=en",
-    },
-    group: "members",
-  },
-  {
     id: "kzaghw",
     name: "Karim Zaghw",
     role: "Researcher",
@@ -215,18 +228,6 @@ const membersRaw: Member[] = [
     links: {
       website: "https://sweetautumnfox.github.io/",
       github: "https://github.com/sweetautumnfox",
-    },
-    group: "members",
-  },
-  {
-    id: "msamiei",
-    name: "Manoosh Samiei",
-    role: "Researcher",
-    affiliation: "Mila",
-    bio: "Principled hierarchies",
-    photo: placeholder("msamiei"),
-    links: {
-      website: "https://manooshsamiei.github.io/",
     },
     group: "members",
   },
