@@ -224,7 +224,7 @@ function JoinPage() {
           world like ours works, with as few resources as possible? We work in projects, each aiming
           at a paper and open code, remote and unpaid by default. Follow{" "}
           <a href={site.twitter} className={linkClass}>
-            @atomresearchlab
+            @atomresearchai
           </a>{" "}
           to hear first about new project opportunities.
         </p>

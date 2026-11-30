@@ -78,9 +78,6 @@ export function Hero() {
             alt={VIDEO_LABEL}
             className="hidden aspect-square w-full rounded-2xl object-cover motion-reduce:block"
           />
-          <figcaption className="mt-3 text-sm text-muted-foreground">
-            Children are the most efficient learners we know.
-          </figcaption>
         </figure>
       </div>
     </section>
