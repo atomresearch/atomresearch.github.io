@@ -42,8 +42,7 @@ function ResearchPage() {
     <>
       <PageHeader title="Research">
         <p>
-          ATOM pursues one question: how can an agent discover how a new world works from as little as
-          possible? These are our papers so far.
+          ATOM pursues one question: how can we learn how any world like ours works, with as few resources as possible? These are our papers so far.
         </p>
       </PageHeader>
 

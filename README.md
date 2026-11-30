@@ -32,6 +32,7 @@ for routine updates.
 | Edit a research theme  | `src/data/themes.ts`                                                          |
 | Change titles, contact | `src/data/site.json` (page titles and descriptions, email, GitHub, X)         |
 | Change the navigation  | `NAV` in `src/components/site/header.tsx` (used by the header and the footer) |
+| Turn on the newsletter | `newsletter.kitFormId` in `src/data/site.json` (empty hides the sign-up). ATOM's Kit form: `10250279` |
 
 Notes:
 

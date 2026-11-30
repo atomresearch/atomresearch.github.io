@@ -1,7 +1,6 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Menu, Moon, Sun, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
-import { useTheme } from "@/hooks/use-theme";
 import { cn } from "@/lib/utils";
 import { AtomWordmark } from "./logo";
 
@@ -15,7 +14,6 @@ export const NAV = [
 ] as const;
 
 export function Header() {
-  const { theme, toggle } = useTheme();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
@@ -62,16 +60,6 @@ export function Header() {
             ))}
           </nav>
 
-          <button
-            type="button"
-            onClick={toggle}
-            aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
-            className="grid h-10 w-10 place-items-center rounded-md text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
-          >
-            {/* Chosen by CSS, so the right icon shows before the script runs. */}
-            <Sun className="hidden h-4 w-4 dark:block" aria-hidden="true" />
-            <Moon className="h-4 w-4 dark:hidden" aria-hidden="true" />
-          </button>
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}

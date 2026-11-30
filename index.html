@@ -7,7 +7,7 @@
     <!-- Page-specific tags (title, description, canonical URL, social card,
          structured data). scripts/prerender.mjs replaces this block for each
          page at build time, and src/lib/seo.ts keeps it current in the app. -->
-    <title>ATOM Research - Build a machine that learns like we do</title>
+    <title>ATOM Research</title>
     <meta
       data-head
       name="description"
@@ -44,16 +44,9 @@
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
   </head>
   <body>
-    <!-- Apply the saved theme (dark by default) before first paint, to avoid a flash. -->
+    <!-- Dark only (30 Nov 2026): set before first paint, to avoid a flash. -->
     <script>
-      (function () {
-        var dark = true;
-        try {
-          var saved = localStorage.getItem("atom-theme");
-          dark = saved ? saved === "dark" : true;
-        } catch (e) {}
-        document.documentElement.classList.toggle("dark", dark);
-      })();
+      document.documentElement.classList.add("dark");
     </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>

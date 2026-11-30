@@ -10,10 +10,12 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ImprintRouteImport } from './routes/imprint'
 import { Route as JoinRouteImport } from './routes/join'
 import { Route as MediaRouteImport } from './routes/media'
 import { Route as NewsRouteImport } from './routes/news'
 import { Route as PhilosophyRouteImport } from './routes/philosophy'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as MembersIndexRouteImport } from './routes/members.index'
@@ -24,6 +26,11 @@ import { Route as ResearchIdRouteImport } from './routes/research.$id'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ImprintRoute = ImprintRouteImport.update({
+  id: '/imprint',
+  path: '/imprint',
   getParentRoute: () => rootRouteImport,
 } as any)
 const JoinRoute = JoinRouteImport.update({
@@ -44,6 +51,11 @@ const NewsRoute = NewsRouteImport.update({
 const PhilosophyRoute = PhilosophyRouteImport.update({
   id: '/philosophy',
   path: '/philosophy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
@@ -79,10 +91,12 @@ const ResearchIdRoute = ResearchIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/imprint': typeof ImprintRoute
   '/join': typeof JoinRoute
   '/media': typeof MediaRoute
   '/news': typeof NewsRoute
   '/philosophy': typeof PhilosophyRoute
+  '/privacy': typeof PrivacyRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/members/$id': typeof MembersIdRoute
   '/research/$id': typeof ResearchIdRoute
@@ -92,10 +106,12 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/imprint': typeof ImprintRoute
   '/join': typeof JoinRoute
   '/media': typeof MediaRoute
   '/news': typeof NewsRoute
   '/philosophy': typeof PhilosophyRoute
+  '/privacy': typeof PrivacyRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/members/$id': typeof MembersIdRoute
   '/research/$id': typeof ResearchIdRoute
@@ -106,10 +122,12 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/imprint': typeof ImprintRoute
   '/join': typeof JoinRoute
   '/media': typeof MediaRoute
   '/news': typeof NewsRoute
   '/philosophy': typeof PhilosophyRoute
+  '/privacy': typeof PrivacyRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/members/$id': typeof MembersIdRoute
   '/research/$id': typeof ResearchIdRoute
@@ -121,10 +139,12 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/imprint'
     | '/join'
     | '/media'
     | '/news'
     | '/philosophy'
+    | '/privacy'
     | '/blog/$slug'
     | '/members/$id'
     | '/research/$id'
@@ -134,10 +154,12 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/imprint'
     | '/join'
     | '/media'
     | '/news'
     | '/philosophy'
+    | '/privacy'
     | '/blog/$slug'
     | '/members/$id'
     | '/research/$id'
@@ -147,10 +169,12 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/imprint'
     | '/join'
     | '/media'
     | '/news'
     | '/philosophy'
+    | '/privacy'
     | '/blog/$slug'
     | '/members/$id'
     | '/research/$id'
@@ -161,10 +185,12 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ImprintRoute: typeof ImprintRoute
   JoinRoute: typeof JoinRoute
   MediaRoute: typeof MediaRoute
   NewsRoute: typeof NewsRoute
   PhilosophyRoute: typeof PhilosophyRoute
+  PrivacyRoute: typeof PrivacyRoute
   BlogSlugRoute: typeof BlogSlugRoute
   MembersIdRoute: typeof MembersIdRoute
   ResearchIdRoute: typeof ResearchIdRoute
@@ -180,6 +206,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/imprint': {
+      id: '/imprint'
+      path: '/imprint'
+      fullPath: '/imprint'
+      preLoaderRoute: typeof ImprintRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/join': {
@@ -208,6 +241,13 @@ declare module '@tanstack/react-router' {
       path: '/philosophy'
       fullPath: '/philosophy'
       preLoaderRoute: typeof PhilosophyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/': {
@@ -257,10 +297,12 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ImprintRoute: ImprintRoute,
   JoinRoute: JoinRoute,
   MediaRoute: MediaRoute,
   NewsRoute: NewsRoute,
   PhilosophyRoute: PhilosophyRoute,
+  PrivacyRoute: PrivacyRoute,
   BlogSlugRoute: BlogSlugRoute,
   MembersIdRoute: MembersIdRoute,
   ResearchIdRoute: ResearchIdRoute,

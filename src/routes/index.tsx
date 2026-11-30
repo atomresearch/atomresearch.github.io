@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Bet } from "@/components/home/bet";
 import { FeaturedPublication } from "@/components/home/featured-publication";
 import { Hero } from "@/components/home/hero";
 import { LatestNews } from "@/components/home/latest-news";
@@ -14,6 +15,7 @@ function HomePage() {
   return (
     <>
       <Hero />
+      <Bet />
       <LatestNews />
       <FeaturedPublication />
       <PeopleStrip />

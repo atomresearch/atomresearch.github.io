@@ -2,16 +2,18 @@
   "name": "ATOM Research",
   "shortName": "ATOM",
   "url": "https://atomresearch.ai",
-  "tagline": "Build a machine that learns like we do",
-  "description": "ATOM Research is a select group of researchers building machines that learn like we do.",
+  "tagline": "Curious agents at scale",
+  "description": "ATOM Research is a select group of AI researchers pursuing one question: how can we learn how any world like ours works, with as few resources as possible?",
   "ogImage": "/og.jpg",
   "email": "hello@atomresearch.ai",
+  "applyForm": "https://tally.so/r/Kp1bQk",
+  "proposeForm": "https://tally.so/r/yXYLAd",
   "github": "https://github.com/atomresearch",
   "twitter": "https://x.com/atomresearchlab",
   "pages": {
     "/": {
-      "title": "ATOM Research - Build a machine that learns like we do",
-      "description": "ATOM Research is a select group of researchers pursuing one question: how can an agent discover how a new world works from as little as possible?"
+      "title": "ATOM Research",
+      "description": "ATOM Research is a select group of AI researchers pursuing one question: how can we learn how any world like ours works, with as few resources as possible?"
     },
     "/research": {
       "title": "Research - ATOM",
@@ -31,8 +33,17 @@
     },
     "/join": {
       "title": "Join Us - ATOM",
-      "description": "Current ATOM projects, and how to propose or lead one."
+      "description": "Open ATOM projects, how they work, and how to apply or propose one."
+    },
+    "/imprint": {
+      "title": "Legal notice - ATOM",
+      "description": "Legal notice (Impressum) for atomresearch.ai."
+    },
+    "/privacy": {
+      "title": "Privacy - ATOM",
+      "description": "How atomresearch.ai handles personal data."
     }
   },
-  "newsletter": ""
+  "newsletter": { "kitFormId": "" },
+  "legal": { "name": "Lancelot Da Costa", "address": "" }
 }

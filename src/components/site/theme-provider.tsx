@@ -32,7 +32,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", THEME_COLOR[theme]);
   }, [theme]);
 
-  // Dark by default (24 Nov 2026): the system setting is not followed; only the toggle changes it.
+  // Dark only since 30 Nov 2026: index.html sets it and the header no longer has a toggle.
 
   const toggle = useCallback(() => {
     setTheme((prev) => {

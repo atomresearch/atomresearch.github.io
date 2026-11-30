@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
 import { Authors, CopyButton, Figure, PaperLinks } from "@/components/site/paper-parts";
+import { PinductorDemos } from "@/components/research/pinductor-demos";
 import { Tag } from "@/components/site/section";
 import { papers, type Paper } from "@/data/papers";
 import { posts } from "@/data/posts";
@@ -121,6 +122,7 @@ function PaperPage() {
       {paper.figure && (
         <Figure figure={paper.figure} className="mx-auto mt-14 max-w-5xl" minWidth={560} />
       )}
+      {paper.id === "pinductor" && <PinductorDemos className="mx-auto mt-12 max-w-4xl" />}
       {paper.results && (
         <Figure figure={paper.results} className="mx-auto mt-12 max-w-4xl" minWidth={520} />
       )}

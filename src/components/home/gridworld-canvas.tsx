@@ -932,13 +932,15 @@ export function GridworldCanvas({
 
     const schedule = () => {
       if (frame || reducedMotion.matches || !onScreen || document.hidden) return;
-      last = 0;
       frame = requestAnimationFrame(tick);
     };
 
+    // Reset the clock only on a pause (resetting it every frame ran the loop at the screen's
+    // refresh rate: twice as fast on 120 Hz screens).
     const stop = () => {
       if (frame) cancelAnimationFrame(frame);
       frame = 0;
+      last = 0;
     };
 
     const resize = () => {

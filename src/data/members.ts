@@ -67,7 +67,7 @@ const membersRaw: Member[] = [
     name: "Lancelot Da Costa",
     role: "Lead, ATOM Research",
     affiliation: "Postdoc, Empirical Inference, MPI-IS",
-    bio: "Bayesian machine learning, world models, and active inference. Previously at ICL and VERSES.",
+    bio: "Probabilistic machine learning, world models, and active inference.",
     photo: placeholder("ldc"),
     links: {
       website: "https://www.lancelotdacosta.com/home",

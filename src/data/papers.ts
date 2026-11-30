@@ -68,7 +68,7 @@ export const papers: Paper[] = [
     },
     results: {
       light: mainResults,
-      alt: "Main task performance: mean return of Pinductor and the baselines on five MiniGrid environments, Block and MineSweeper, with 95% intervals for Pinductor and POMDP Coder and the optimal reference dashed.",
+      alt: "Main task performance: mean return of Pinductor and the baselines on five MiniGrid environments, Block and MineSweeper, with 95% intervals for Pinductor and POMDP Coder (privileged) and the optimal reference dashed.",
       caption:
         "Main task performance: mean return of Pinductor and the baselines on five MiniGrid environments, Block and MineSweeper.",
       width: 1030,
