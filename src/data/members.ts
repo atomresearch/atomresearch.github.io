@@ -1,6 +1,6 @@
 // Group members, in the order they are listed on the members page (Lancelot's order: Mridul after
 // Mathis, Manoosh higher; 30 Nov), then alumni. `role` (Lancelot, 1 Dec 2026): "Researcher" for
-// every member, "Founder and director" for Lancelot, "Advisor" for advisors; internal roles stay internal.
+// everyone except Lancelot ("Founder and director"), advisors included; internal roles stay internal.
 export type Member = {
   id: string;
   name: string;
@@ -295,7 +295,7 @@ const membersRaw: Member[] = [
   {
     id: "wnuijten",
     name: "Wouter Nuijten",
-    role: "Advisor",
+    role: "Researcher",
     affiliation: "TU Eindhoven · Lazy Dynamics",
     bio: "Active inference as variational inference, message passing, and probabilistic programming",
     photo: placeholder("wnuijten"),
@@ -307,7 +307,7 @@ const membersRaw: Member[] = [
   {
     id: "tgavenciak",
     name: "Tomáš Gavenčiak",
-    role: "Advisor",
+    role: "Researcher",
     affiliation: "Charles University · ACS Research",
     bio: "AI alignment, game theory, and LLM agent interactions",
     photo: placeholder("tgavenciak"),
