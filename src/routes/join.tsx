@@ -176,7 +176,8 @@ const FAQ = [
     q: "What do I agree to when I join?",
     a: (
       <>
-        A short contributor note: authorship as above, an open license, confidentiality about other
+        A short contributor note: authorship as above, a code of research integrity, an open
+        license, confidentiality about other
         people&apos;s unpublished work, and the final code of published projects in the {GITHUB_ORG}.
       </>
     ),
