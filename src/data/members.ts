@@ -82,7 +82,7 @@ const membersRaw: Member[] = [
     id: "msharma",
     name: "Mridul Sharma",
     role: "Researcher",
-    affiliation: "IRIIS",
+    affiliation: "AI engineer, Lamida",
     bio: "Language Models, World Models and Reinforcement Learning",
     photo: placeholder("msharma"),
     links: {
