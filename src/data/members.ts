@@ -42,7 +42,7 @@ const membersRaw: Member[] = [
     id: "dhyland",
     name: "David Hyland",
     role: "Researcher",
-    affiliation: "University of Oxford",
+    affiliation: "Postdoc, University of Oxford",
     bio: "Game theory, Bounded rationality, collective intelligence, and models of human cognition",
     photo: placeholder("dhyland"),
     links: {
@@ -55,7 +55,7 @@ const membersRaw: Member[] = [
     id: "vsix",
     name: "Valentin Six",
     role: "Researcher",
-    affiliation: "University of Virginia",
+    affiliation: "PhD student, University of Virginia",
     bio: "Large Language Models and World Models",
     photo: placeholder("vsix"),
     links: {
@@ -69,7 +69,7 @@ const membersRaw: Member[] = [
     id: "mfajeau",
     name: "Mathis Fajeau",
     role: "Researcher",
-    affiliation: "Inria Bordeaux",
+    affiliation: "PhD student, Inria Bordeaux",
     bio: "World Models, Custom Cuda Kernels and High Performance Computing",
     photo: placeholder("mfajeau"),
     links: {
@@ -95,7 +95,7 @@ const membersRaw: Member[] = [
     id: "apashea",
     name: "Andrew Pashea",
     role: "Researcher",
-    affiliation: "Active Inference Institute",
+    affiliation: "Research engineer, Active Inference Institute",
     bio: "Active inference and hierarchical world models.",
     photo: placeholder("apashea"),
     links: {
@@ -121,8 +121,8 @@ const membersRaw: Member[] = [
     id: "msamiei",
     name: "Manoosh Samiei",
     role: "Researcher",
-    affiliation: "Mila",
-    bio: "Principled hierarchies",
+    affiliation: "PhD student, McGill and Mila",
+    bio: "Hierarchical reinforcement learning and continual learning",
     photo: placeholder("msamiei"),
     links: {
       website: "https://manooshsamiei.github.io/",
@@ -146,7 +146,7 @@ const membersRaw: Member[] = [
     id: "mlbath",
     name: "Mounir Lbath",
     role: "Researcher",
-    affiliation: "École Polytechnique",
+    affiliation: "Student, École Polytechnique",
     bio: "LLM state-space discovery",
     photo: placeholder("mlbath"),
     links: {
@@ -159,7 +159,7 @@ const membersRaw: Member[] = [
     id: "abelfatmi",
     name: "Ayoub Belfatmi",
     role: "Researcher",
-    affiliation: "École Polytechnique",
+    affiliation: "Student, École Polytechnique",
     bio: "LLM state-space discovery",
     photo: placeholder("abelfatmi"),
     links: {},
@@ -169,7 +169,7 @@ const membersRaw: Member[] = [
     id: "mbagherian",
     name: "Mobin Bagherian",
     role: "Researcher",
-    affiliation: "Sharif University of Technology",
+    affiliation: "BSc student, Sharif University of Technology",
     bio: "Collective behavior, active inference, and mechanistic interpretability",
     photo: placeholder("mbagherian"),
     links: {
@@ -182,7 +182,7 @@ const membersRaw: Member[] = [
     id: "mteymourian",
     name: "Mazdak Teymourian",
     role: "Researcher",
-    affiliation: "Sharif University of Technology",
+    affiliation: "Research assistant, Sharif University of Technology",
     bio: "Trustworthy ML, reinforcement learning, and active inference",
     photo: placeholder("mteymourian"),
     links: {
@@ -197,7 +197,7 @@ const membersRaw: Member[] = [
     name: "Marc Pritsch",
     role: "Researcher",
     affiliation: "Heidelberg University",
-    bio: "Renormalising generative models and active inference",
+    bio: "Model-based reinforcement learning, active inference and probabilistic machine learning",
     photo: placeholder("mpritsch"),
     links: {},
     group: "members",
@@ -207,8 +207,8 @@ const membersRaw: Member[] = [
     name: "Althea Lee",
     aliases: ["Jeongjun Lee"],
     role: "Researcher",
-    affiliation: "GIST",
-    bio: "Theoretical active inference and how intelligence can emerge",
+    affiliation: "BSc student, GIST",
+    bio: "Theoretical AI and how intelligence can emerge",
     photo: placeholder("jlee"),
     links: {
       website: "https://sweetautumnfox.github.io/",
@@ -220,7 +220,7 @@ const membersRaw: Member[] = [
     id: "agholamzadeh",
     name: "Ali Gholamzadeh",
     role: "Researcher",
-    affiliation: "MPI for Biological Cybernetics",
+    affiliation: "PhD student, MPI for Biological Cybernetics",
     bio: "Hierarchical reinforcement learning",
     photo: placeholder("agholamzadeh"),
     links: {
@@ -244,7 +244,7 @@ const membersRaw: Member[] = [
     id: "snamjoshi",
     name: "Sanjeev Namjoshi",
     role: "Researcher",
-    affiliation: "Noumenal Labs",
+    affiliation: "Machine learning engineer, Noumenal Labs",
     bio: "Active inference, Bayesian mechanics, and living systems",
     photo: placeholder("snamjoshi"),
     links: {
@@ -257,7 +257,7 @@ const membersRaw: Member[] = [
     id: "fpaterson",
     name: "Fraser Paterson",
     role: "Researcher",
-    affiliation: "University of Glasgow",
+    affiliation: "PhD student, University of Glasgow",
     bio: "Compositional active inference and Bayesian mechanics",
     photo: placeholder("fpaterson"),
     links: {},
@@ -267,7 +267,7 @@ const membersRaw: Member[] = [
     id: "dfriedman",
     name: "Daniel Ari Friedman",
     role: "Researcher",
-    affiliation: "Active Inference Institute",
+    affiliation: "President, Active Inference Institute",
     bio: "Active inference, collective behavior, and cognitive security",
     photo: placeholder("dfriedman"),
     links: {
@@ -282,7 +282,7 @@ const membersRaw: Member[] = [
     name: "Ben Waldeck",
     aliases: ["Benedikt Waldeck"],
     role: "Researcher",
-    affiliation: "University of Modena and Reggio Emilia",
+    affiliation: "PhD student, University of Modena and Reggio Emilia",
     bio: "Active inference, message passing, and hierarchical Bayesian models",
     photo: placeholder("bwaldeck"),
     links: {
@@ -296,7 +296,7 @@ const membersRaw: Member[] = [
     id: "wnuijten",
     name: "Wouter Nuijten",
     role: "Researcher",
-    affiliation: "TU Eindhoven · Lazy Dynamics",
+    affiliation: "PhD candidate, TU Eindhoven · Lazy Dynamics",
     bio: "Active inference as variational inference, message passing, and probabilistic programming",
     photo: placeholder("wnuijten"),
     links: {
@@ -308,7 +308,7 @@ const membersRaw: Member[] = [
     id: "tgavenciak",
     name: "Tomáš Gavenčiak",
     role: "Researcher",
-    affiliation: "Charles University · ACS Research",
+    affiliation: "Researcher, ACS Research · Charles University",
     bio: "AI alignment, game theory, and LLM agent interactions",
     photo: placeholder("tgavenciak"),
     links: {
@@ -335,7 +335,7 @@ const membersRaw: Member[] = [
     id: "aamayuelas",
     name: "Alfonso Amayuelas",
     role: "Researcher",
-    affiliation: "UC Santa Barbara",
+    affiliation: "PhD candidate, UC Santa Barbara",
     bio: "LLM Capabilities, Agent Based Systems, and Application of LLMs",
     photo: placeholder("aamayelas"),
     links: {
@@ -349,7 +349,7 @@ const membersRaw: Member[] = [
     name: "Tim Xiao",
     aliases: ["Tim Z. Xiao"],
     role: "Researcher",
-    affiliation: "University of Tübingen · MPI-IS",
+    affiliation: "PhD candidate, University of Tübingen · MPI-IS",
     bio: "Causality, Large Language Models, and World Models",
     photo: placeholder("txiao"),
     links: {
@@ -362,7 +362,7 @@ const membersRaw: Member[] = [
     id: "maansari",
     name: "Mohammed Abbas Ansari",
     role: "Researcher",
-    affiliation: "University of Tübingen",
+    affiliation: "MSc student, University of Tübingen",
     bio: "Computational neuroscience and natural building blocks for world models",
     photo: placeholder("maansari"),
     links: {
@@ -374,7 +374,7 @@ const membersRaw: Member[] = [
     id: "kzaghw",
     name: "Karim Zaghw",
     role: "Researcher",
-    affiliation: "University of Tübingen",
+    affiliation: "MSc student, University of Tübingen",
     bio: "Renormalising generative models and active inference",
     photo: placeholder("kzaghw"),
     links: {
