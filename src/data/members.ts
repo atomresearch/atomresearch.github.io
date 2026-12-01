@@ -293,6 +293,19 @@ const membersRaw: Member[] = [
     group: "members",
   },
   {
+    id: "utazawa",
+    name: "Ukyo (Toby) Tazawa",
+    aliases: ["Ukyo Tazawa"],
+    role: "Researcher",
+    affiliation: "PhD student, Kyoto University · RIKEN CBS",
+    bio: "Theoretical neuroscience and the free energy principle",
+    photo: placeholder("utazawa"),
+    links: {
+      website: "https://uttazawa.github.io/",
+    },
+    group: "members",
+  },
+  {
     id: "wnuijten",
     name: "Wouter Nuijten",
     role: "Researcher",
@@ -322,7 +335,7 @@ const membersRaw: Member[] = [
     id: "fpanse",
     name: "Frederik Panse",
     role: "Researcher",
-    affiliation: "University of Tübingen · MPI-IS",
+    affiliation: "Research intern, University of Tübingen · MPI-IS",
     bio: "Bayesian ML, Cognitive Modeling, and Causality",
     photo: placeholder("fpanse"),
     links: {
