@@ -23,7 +23,7 @@ function BlogIndex() {
         <p>Research updates, paper walk-throughs, and demos from ATOM Research.</p>
       </PageHeader>
 
-      <div className="container-page">
+      <div className="container-page pb-16 md:pb-24">
         {latest ? (
           <PostCard post={latest} featured />
         ) : (

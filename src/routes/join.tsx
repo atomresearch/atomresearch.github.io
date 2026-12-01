@@ -291,8 +291,8 @@ function JoinPage() {
             </div>
           </div>
           <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">
-            The form asks for your CV and a short proposal: what it would improve in our agent or
-            our benchmark, and the result that would show it, or which of our decisions it would
+            The form asks for your CV, the hours a week you can give, and a short proposal: what it
+            would improve in our agent or our benchmark, and the result that would show it, or which of our decisions it would
             inform or could change; what it needs; and how it builds on or challenges previous ATOM
             papers. We review proposals about once a month and decide after an interview.
           </p>

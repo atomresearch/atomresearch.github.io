@@ -25,7 +25,7 @@ export const Route = createFileRoute("/members/")({
 
 function MembersPage() {
   return (
-    <>
+    <div className="pb-16 md:pb-24">
       <PageHeader title="Members">
         <p>The people building ATOM.</p>
       </PageHeader>
@@ -44,7 +44,7 @@ function MembersPage() {
           <MemberGrid list={members.filter((m) => m.group === "alumni")} />
         </section>
       )}
-    </>
+    </div>
   );
 }
 

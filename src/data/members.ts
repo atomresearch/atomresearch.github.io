@@ -1,7 +1,6 @@
-// Group members, in the order they are listed on the members page: roughly by role (Lancelot's
-// order, 30 Nov: Mridul after Mathis, Manoosh after the project PIs), then alumni. `role` is the person's highest
-// ATOM role (Lancelot, 30 Nov 2026): Founder and director, Project PI, Project lead, Researcher, Advisor (to ATOM as
-// a whole), Project advisor (on a project).
+// Group members, in the order they are listed on the members page (Lancelot's order: Mridul after
+// Mathis, Manoosh higher; 30 Nov), then alumni. `role` (Lancelot, 1 Dec 2026): "Researcher" for
+// every member, "Founder and director" for Lancelot, "Advisor" for advisors; internal roles stay internal.
 export type Member = {
   id: string;
   name: string;
@@ -42,7 +41,7 @@ const membersRaw: Member[] = [
   {
     id: "dhyland",
     name: "David Hyland",
-    role: "Project PI",
+    role: "Researcher",
     affiliation: "University of Oxford",
     bio: "Game theory, Bounded rationality, collective intelligence, and models of human cognition",
     photo: placeholder("dhyland"),
@@ -55,7 +54,7 @@ const membersRaw: Member[] = [
   {
     id: "vsix",
     name: "Valentin Six",
-    role: "Project PI",
+    role: "Researcher",
     affiliation: "University of Virginia",
     bio: "Large Language Models and World Models",
     photo: placeholder("vsix"),
@@ -69,7 +68,7 @@ const membersRaw: Member[] = [
   {
     id: "mfajeau",
     name: "Mathis Fajeau",
-    role: "Project PI",
+    role: "Researcher",
     affiliation: "Inria Bordeaux",
     bio: "World Models, Custom Cuda Kernels and High Performance Computing",
     photo: placeholder("mfajeau"),
@@ -84,7 +83,7 @@ const membersRaw: Member[] = [
     name: "Mridul Sharma",
     role: "Researcher",
     affiliation: "IRIIS",
-    bio: "Language Models, VLA models, Reinforcement Learning",
+    bio: "Language Models, World Models and Reinforcement Learning",
     photo: placeholder("msharma"),
     links: {
       website: "https://mridul3301.github.io/",
@@ -95,7 +94,7 @@ const membersRaw: Member[] = [
   {
     id: "apashea",
     name: "Andrew Pashea",
-    role: "Project PI",
+    role: "Researcher",
     affiliation: "Active Inference Institute",
     bio: "Active inference and hierarchical world models.",
     photo: placeholder("apashea"),
@@ -108,7 +107,7 @@ const membersRaw: Member[] = [
   {
     id: "tsalvatori",
     name: "Tommaso Salvatori",
-    role: "Project PI",
+    role: "Researcher",
     affiliation: "Co-founder, Relational Intelligence",
     bio: "Predictive coding, active inference, and structure learning",
     photo: placeholder("tsalvatori"),
@@ -133,7 +132,7 @@ const membersRaw: Member[] = [
   {
     id: "apawar",
     name: "Aman Pawar",
-    role: "Project lead",
+    role: "Researcher",
     affiliation: "PhD researcher, MPI Magdeburg",
     bio: "Scientific machine learning and principled hierarchies",
     photo: placeholder("apawar"),
@@ -146,7 +145,7 @@ const membersRaw: Member[] = [
   {
     id: "mlbath",
     name: "Mounir Lbath",
-    role: "Project lead",
+    role: "Researcher",
     affiliation: "École Polytechnique",
     bio: "LLM state-space discovery",
     photo: placeholder("mlbath"),
@@ -159,7 +158,7 @@ const membersRaw: Member[] = [
   {
     id: "abelfatmi",
     name: "Ayoub Belfatmi",
-    role: "Project lead",
+    role: "Researcher",
     affiliation: "École Polytechnique",
     bio: "LLM state-space discovery",
     photo: placeholder("abelfatmi"),
@@ -169,7 +168,7 @@ const membersRaw: Member[] = [
   {
     id: "mbagherian",
     name: "Mobin Bagherian",
-    role: "Project lead",
+    role: "Researcher",
     affiliation: "Sharif University of Technology",
     bio: "Collective behavior, active inference, and mechanistic interpretability",
     photo: placeholder("mbagherian"),
@@ -182,7 +181,7 @@ const membersRaw: Member[] = [
   {
     id: "mteymourian",
     name: "Mazdak Teymourian",
-    role: "Project lead",
+    role: "Researcher",
     affiliation: "Sharif University of Technology",
     bio: "Trustworthy ML, reinforcement learning, and active inference",
     photo: placeholder("mteymourian"),
@@ -190,20 +189,6 @@ const membersRaw: Member[] = [
       website: "https://mazmaztey.github.io/",
       scholar: "https://scholar.google.com/citations?user=oDRYjcEAAAAJ",
       github: "https://github.com/MazMazTey",
-    },
-    group: "members",
-  },
-  {
-    id: "kzaghw",
-    name: "Karim Zaghw",
-    role: "Researcher",
-    affiliation: "University of Tübingen",
-    bio: "Renormalising generative models and active inference",
-    photo: placeholder("kzaghw"),
-    links: {
-      website: "https://kzaghw.github.io/kzaghw/",
-      scholar: "https://scholar.google.com/citations?user=mdIKIOIAAAAJ",
-      github: "https://github.com/KZaghw",
     },
     group: "members",
   },
@@ -236,7 +221,7 @@ const membersRaw: Member[] = [
     name: "Ali Gholamzadeh",
     role: "Researcher",
     affiliation: "MPI for Biological Cybernetics",
-    bio: "Principled hierarchies",
+    bio: "Hierarchical reinforcement learning",
     photo: placeholder("agholamzadeh"),
     links: {
       website: "https://agholamzade.github.io/",
@@ -248,7 +233,7 @@ const membersRaw: Member[] = [
     name: "Zander von Neudegg",
     role: "Researcher",
     affiliation: "",
-    bio: "Emergent hierarchies and agent benchmarks",
+    bio: "LLM capabilities and engineering",
     photo: placeholder("zvonneudegg"),
     links: {
       github: "https://github.com/zandervonn",
@@ -322,7 +307,7 @@ const membersRaw: Member[] = [
   {
     id: "tgavenciak",
     name: "Tomáš Gavenčiak",
-    role: "Project advisor",
+    role: "Advisor",
     affiliation: "Charles University · ACS Research",
     bio: "AI alignment, game theory, and LLM agent interactions",
     photo: placeholder("tgavenciak"),
@@ -382,6 +367,20 @@ const membersRaw: Member[] = [
     photo: placeholder("maansari"),
     links: {
       website: "https://m-abbas-ansari.github.io/",
+    },
+    group: "alumni",
+  },
+  {
+    id: "kzaghw",
+    name: "Karim Zaghw",
+    role: "Researcher",
+    affiliation: "University of Tübingen",
+    bio: "Renormalising generative models and active inference",
+    photo: placeholder("kzaghw"),
+    links: {
+      website: "https://kzaghw.github.io/kzaghw/",
+      scholar: "https://scholar.google.com/citations?user=mdIKIOIAAAAJ",
+      github: "https://github.com/KZaghw",
     },
     group: "alumni",
   },
