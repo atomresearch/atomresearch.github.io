@@ -183,7 +183,7 @@ const FAQ = [
   },
   {
     q: "What happens when my project ends?",
-    a: "You stay with us between projects. Once a quarter we ask who wants to stay for a next one; those who don't answer join the alumni, who keep their listing, their papers and letters, and the Roundtable invitation. Joining a project brings you back.",
+    a: "You can stay with us between projects. Once a quarter we ask who wants to stay for a next one; those who don't answer join the alumni, who keep their listing, their papers and their letters. Joining a project brings you back.",
   },
 ];
 
