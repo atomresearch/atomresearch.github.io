@@ -26,7 +26,7 @@ const membersRaw: Member[] = [
   {
     id: "ldc",
     name: "Lancelot Da Costa",
-    role: "Founder",
+    role: "Founder and lead",
     affiliation: "Postdoc, Empirical Inference, MPI-IS",
     bio: "Probabilistic machine learning, world models, and active inference.",
     photo: placeholder("ldc"),
