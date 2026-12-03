@@ -1,6 +1,6 @@
 // Group members, in the order they are listed on the members page (Lancelot, 1 Dec): the most
 // involved first, then senior people, then PhD, MSc and BSc students (A-Z); alumni likewise. `role` (Lancelot, 1 Dec 2026): "Researcher" for
-// everyone except Lancelot ("Founder and director") and Bernhard ("Advisor", ATOM-wide adviser since 3 Dec 2026), project advisors included; internal roles stay internal.
+// everyone except Lancelot ("Founder") and Bernhard ("Advisor", ATOM-wide adviser since 3 Dec 2026), project advisors included; internal roles stay internal.
 export type Member = {
   id: string;
   name: string;
@@ -26,7 +26,7 @@ const membersRaw: Member[] = [
   {
     id: "ldc",
     name: "Lancelot Da Costa",
-    role: "Founder and director",
+    role: "Founder",
     affiliation: "Postdoc, Empirical Inference, MPI-IS",
     bio: "Probabilistic machine learning, world models, and active inference.",
     photo: placeholder("ldc"),
