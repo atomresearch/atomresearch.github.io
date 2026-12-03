@@ -137,6 +137,19 @@ const STEPS = [
 
 const OFFER = [
   {
+    name: "One team, one question",
+    desc: (
+      <>
+        We work as a{" "}
+        <Link to="/members/" className={linkClass}>
+          team
+        </Link>{" "}
+        to solve one of the central open problems in AI. Our projects build on and feed into each
+        other.
+      </>
+    ),
+  },
+  {
     name: "Authorship",
     desc: "The lead researcher is first author. Everyone who contributes to the end is a co-author, and every paper states who did what.",
   },
@@ -227,7 +240,11 @@ function JoinPage() {
           <a href={site.twitter} className={linkClass}>
             @atomresearchai
           </a>{" "}
-          to hear first about new project opportunities.
+          to hear first about new project opportunities—or{" "}
+          <a href="#propose" className={linkClass}>
+            propose your own
+          </a>
+          .
         </p>
       </PageHeader>
 
@@ -287,12 +304,12 @@ function JoinPage() {
             <div className="rounded-xl border border-border bg-card p-5">
               <h4 className="font-medium">As its lead researcher</h4>
               <p className={`mt-1.5 ${small}`}>
-                To do the work hands-on and full time, as a student or trained researcher.
+                To do the work hands-on and full time, as a trained researcher or a student. New leads start with a trial period.
               </p>
             </div>
           </div>
           <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">
-            The form asks for your CV, the hours a week you can give, and a short proposal: what it
+            The form asks for your CV, the hours a week you can give, and a short note: what it
             would improve in our agent or our benchmark, and the result that would show it, or which of our decisions it would
             inform or could change; what it needs; and how it builds on or challenges previous ATOM
             papers. We review proposals about once a month and decide after an interview.

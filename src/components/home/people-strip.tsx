@@ -13,7 +13,7 @@ export function PeopleStrip() {
       <div className="container-page flex flex-wrap items-center justify-between gap-x-10 gap-y-6 py-12 md:py-16">
         <div>
           <h2 id="people" className="text-3xl tracking-[-0.02em] md:text-[2.5rem]">
-            The people building ATOM.
+            One team, one question.
           </h2>
           <Link to="/members/" className={`${moreLinkClass} mt-4`}>
             Members <ArrowRight aria-hidden="true" />

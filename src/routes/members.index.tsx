@@ -32,7 +32,7 @@ function MembersPage() {
 
       <section aria-labelledby="members-heading" className="container-page">
         <h2 id="members-heading" className="eyebrow border-b border-border-strong pb-3">
-          Members &amp; Researchers
+          Current team
         </h2>
         <MemberGrid list={members.filter((m) => m.group !== "alumni")} />
       </section>

@@ -1,6 +1,6 @@
 // Group members, in the order they are listed on the members page (Lancelot, 1 Dec): the most
 // involved first, then senior people, then PhD, MSc and BSc students (A-Z); alumni likewise. `role` (Lancelot, 1 Dec 2026): "Researcher" for
-// everyone except Lancelot ("Founder and director"), advisors included; internal roles stay internal.
+// everyone except Lancelot ("Founder and director") and Bernhard ("Advisor", ATOM-wide adviser since 3 Dec 2026), project advisors included; internal roles stay internal.
 export type Member = {
   id: string;
   name: string;
@@ -39,6 +39,19 @@ const membersRaw: Member[] = [
     group: "members",
   },
   {
+    id: "bschoelkopf",
+    name: "Bernhard Schölkopf",
+    role: "Advisor",
+    affiliation: "Director, Empirical Inference, MPI-IS",
+    bio: "Causality, world models, and machine learning for science.",
+    photo: placeholder("bschoelkopf"),
+    links: {
+      website: "https://is.mpg.de/person/bs",
+      scholar: "https://scholar.google.com/citations?user=DZ-fHPgAAAAJ&hl=en",
+    },
+    group: "members",
+  },
+  {
     id: "dhyland",
     name: "David Hyland",
     role: "Researcher",
@@ -69,7 +82,7 @@ const membersRaw: Member[] = [
     name: "Andrew Pashea",
     role: "Researcher",
     affiliation: "Research engineer, Active Inference Institute",
-    bio: "Active inference and hierarchical world models.",
+    bio: "Hierarchical world models and active inference.",
     photo: placeholder("apashea"),
     links: {
       website: "https://apashea.github.io/",
@@ -161,7 +174,7 @@ const membersRaw: Member[] = [
     name: "Daniel Ari Friedman",
     role: "Researcher",
     affiliation: "President, Active Inference Institute",
-    bio: "Active inference, collective behavior, and cognitive security",
+    bio: "Collective behavior, active inference, and cognitive security",
     photo: placeholder("dfriedman"),
     links: {
       website: "https://danielarifriedman.com/",
@@ -175,7 +188,7 @@ const membersRaw: Member[] = [
     name: "Sanjeev Namjoshi",
     role: "Researcher",
     affiliation: "Machine learning engineer, Noumenal Labs",
-    bio: "Active inference, Bayesian mechanics, and living systems",
+    bio: "Active inference, Bayesian mechanics, and engineering",
     photo: placeholder("snamjoshi"),
     links: {
       website: "https://sanjeevnamjoshi.com/",
@@ -188,7 +201,7 @@ const membersRaw: Member[] = [
     name: "Wouter Nuijten",
     role: "Researcher",
     affiliation: "PhD candidate, TU Eindhoven · Lazy Dynamics",
-    bio: "Active inference as variational inference, message passing, and probabilistic programming",
+    bio: "Probabilistic programming, message passing, and active inference",
     photo: placeholder("wnuijten"),
     links: {
       website: "https://wouterwln.github.io/",
@@ -227,7 +240,7 @@ const membersRaw: Member[] = [
     name: "Fraser Paterson",
     role: "Researcher",
     affiliation: "PhD student, University of Glasgow",
-    bio: "Compositional active inference and Bayesian mechanics",
+    bio: "Compositional active inference",
     photo: placeholder("fpaterson"),
     links: {},
     group: "members",
@@ -237,7 +250,7 @@ const membersRaw: Member[] = [
     name: "Marc Pritsch",
     role: "Researcher",
     affiliation: "PhD student, Heidelberg University",
-    bio: "Model-based reinforcement learning, active inference and probabilistic machine learning",
+    bio: "Model-based reinforcement learning, Bayesian methods and probabilistic machine learning",
     photo: placeholder("mpritsch"),
     links: {},
     group: "members",
@@ -248,7 +261,7 @@ const membersRaw: Member[] = [
     aliases: ["Ukyo Tazawa"],
     role: "Researcher",
     affiliation: "PhD student, Kyoto University · RIKEN CBS",
-    bio: "Theoretical neuroscience and the free energy principle",
+    bio: "Theoretical neuroscience.",
     photo: placeholder("utazawa"),
     links: {
       website: "https://uttazawa.github.io/",
@@ -284,7 +297,7 @@ const membersRaw: Member[] = [
     name: "Mazdak Teymourian",
     role: "Researcher",
     affiliation: "Research assistant, Sharif University of Technology",
-    bio: "Trustworthy ML, reinforcement learning, and active inference",
+    bio: "Multiagent systems, reinforcement learning, and trustworthy ML",
     photo: placeholder("mteymourian"),
     links: {
       website: "https://mazmaztey.github.io/",
@@ -298,7 +311,7 @@ const membersRaw: Member[] = [
     name: "Mobin Bagherian",
     role: "Researcher",
     affiliation: "BSc student, Sharif University of Technology",
-    bio: "Collective behavior, active inference, and mechanistic interpretability",
+    bio: "Collective behavior and mechanistic interpretability",
     photo: placeholder("mbagherian"),
     links: {
       scholar: "https://scholar.google.com/citations?user=0zOzh2QAAAAJ",
