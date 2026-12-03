@@ -42,7 +42,7 @@ const membersRaw: Member[] = [
     id: "bschoelkopf",
     name: "Bernhard Schölkopf",
     role: "Advisor",
-    affiliation: "Director, Empirical Inference, MPI-IS",
+    affiliation: "Director, Empirical Inference, MPI-IS · ELLIS Institute Tübingen",
     bio: "Causality, world models, and machine learning for science.",
     photo: placeholder("bschoelkopf"),
     links: {
