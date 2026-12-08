@@ -3,13 +3,15 @@ import { ArrowRight } from "lucide-react";
 import { useEffect, useRef } from "react";
 import { Button } from "@/components/ui/button";
 
-// Hero video (30 Nov 2026): nine free Pexels clips cut into one 21.2 s square loop, in this order
-// (pexels.com/video/<id>): 7003166, 6209226 (Yan Krukau), 8909675, 8779714, 34584106, 39079750,
-// 3196565 (Pressmaster; cut before the diaper shows), 6622837, 4625824 (Pavel Danilyuk).
+// Hero video (30 Nov 2026; recut 8 Dec with about 4.6 s per clip, each on its moment of exploration,
+// 0.4 s cross-fades, 38.2 s loop): nine free Pexels clips in this order (pexels.com/video/<id>, seconds used):
+// 6209226 (Yan Krukau) 3.0-7.6, 8909675 0-4.6, 8779714 6.8-11.4, 7003166 9.0-13.6, 34584106 0.4-5.0,
+// 39079750 33.0-37.6, 3196565 (Pressmaster; before the diaper shows) 0.4-5.0, 6622837 4.2-8.8,
+// 4625824 (Pavel Danilyuk) 0.6-5.2. A younger child opens the loop (Lancelot, 8 Dec).
 // Pexels licence: free use, no attribution required. (Clips of the Pinductor agent were tried in between and
 // dropped the same day: toy worlds look small next to real footage. The toddler on the hill was dropped too.)
 const VIDEO_LABEL =
-  "Children exploring: a toddler testing an egg, a baby examining a toy, a hand reaching for a red cap, a baby turning over blocks, a hand among leaves, a baby reaching for toys outdoors, a baby crawling, a baby studying a bead-maze toy, and a toddler holding out what she found.";
+  "Children exploring: a baby examining a toy, a hand reaching for a red cap, a baby turning over blocks, a toddler testing an egg, a hand among leaves, a baby examining a toy outdoors, a baby crawling, a baby studying a bead-maze toy, and a toddler holding out what she found.";
 
 // TODO(human): where the video goes on phones (one line). See the note in the chat.
 const PHONE_PLACEMENT = "";
@@ -56,7 +58,7 @@ export function Hero() {
           <video
             ref={video}
             className="aspect-square w-full cursor-pointer rounded-2xl object-cover motion-reduce:hidden"
-            poster="/media/hero-explore.jpg"
+            poster="/media/hero-explore-v2.jpg"
             autoPlay
             muted
             loop
@@ -69,12 +71,19 @@ export function Hero() {
               if (v.paused) v.play().catch(() => {});
               else v.pause();
             }}
+            // Safari can stop at the end despite `loop`: restart by hand.
+            onEnded={(e) => {
+              const v = e.currentTarget;
+              v.currentTime = 0;
+              v.play().catch(() => {});
+            }}
           >
-            <source src="/media/hero-explore.webm" type="video/webm" />
-            <source src="/media/hero-explore.mp4" type="video/mp4" />
+            {/* MP4 first: Safari picks the WebM when it comes first and then fails to play it. */}
+            <source src="/media/hero-explore-v2.mp4" type="video/mp4" />
+            <source src="/media/hero-explore-v2.webm" type="video/webm" />
           </video>
           <img
-            src="/media/hero-explore.jpg"
+            src="/media/hero-explore-v2.jpg"
             alt={VIDEO_LABEL}
             className="hidden aspect-square w-full rounded-2xl object-cover motion-reduce:block"
           />

@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { PinductorShowcase } from "@/components/research/pinductor-showcase";
 import { Authors, Figure, PaperLinks } from "@/components/site/paper-parts";
 import { papers } from "@/data/papers";
 import { byDateDesc } from "@/lib/format";
@@ -42,7 +43,11 @@ export function FeaturedPublication() {
           <PaperLinks paper={paper} className="mt-7" />
         </div>
 
-        {paper.figure && <Figure figure={paper.figure} className="lg:pt-2" minWidth={540} />}
+        {paper.id === "pinductor" ? (
+          <PinductorShowcase stack className="mx-auto w-full max-w-xl lg:pt-2" />
+        ) : (
+          paper.figure && <Figure figure={paper.figure} className="lg:pt-2" minWidth={540} />
+        )}
       </div>
     </section>
   );

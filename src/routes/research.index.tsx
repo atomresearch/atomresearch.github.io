@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useState } from "react";
+import { PinductorShowcase } from "@/components/research/pinductor-showcase";
 import { Authors, Figure, PaperLinks } from "@/components/site/paper-parts";
 import { PageHeader, SectionHeading, Tag } from "@/components/site/section";
 import { Button } from "@/components/ui/button";
@@ -127,8 +128,10 @@ function Publication({ paper }: { paper: Paper }) {
           ))}
         </ul>
         <PaperLinks paper={paper} className="mt-6" />
-        {paper.results && (
-          <Figure figure={paper.results} className="mt-9 max-w-3xl" minWidth={520} />
+        {paper.id === "pinductor" ? (
+          <PinductorShowcase className="mt-9 max-w-4xl" />
+        ) : (
+          paper.results && <Figure figure={paper.results} className="mt-9 max-w-3xl" minWidth={520} />
         )}
       </div>
     </article>
